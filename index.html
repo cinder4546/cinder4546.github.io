@@ -1,0 +1,1562 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>漂亮的妈妈_亲子生活美学_妈妈成长指南</title>
+  <meta name="description" content="漂亮的妈妈，聚焦亲子生活美学与妈妈自我成长，提供穿搭灵感、亲子共读、生活仪式感、情绪管理、健康食谱与社区问答等实用内容，适合追求生活品质的年轻妈妈日常翻阅。">
+  <meta name="keywords" content="亲子穿搭,妈妈成长,生活仪式感,亲子共读,妈妈社区">
+  <style>
+    :root {
+      --brand: #b85c6e;
+      --brand-dark: #8e4152;
+      --brand-light: #f7e9ec;
+      --accent: #e7a3b0;
+      --gold: #c9a96e;
+      --ink: #2d2427;
+      --ink-soft: #5f5357;
+      --ink-mute: #8f8186;
+      --bg: #fdfaf9;
+      --panel: #ffffff;
+      --line: #efe4e6;
+      --line-soft: #f6eef0;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-sm: 0 2px 8px rgba(120, 70, 80, 0.06);
+      --shadow-md: 0 8px 24px rgba(120, 70, 80, 0.09);
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      --font-serif: "Songti SC", "Noto Serif SC", Georgia, serif;
+      --header-h: 64px;
+      --notice-h: 38px;
+      --sticky-offset: calc(var(--header-h) + var(--notice-h));
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--sticky-offset) + 16px); }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    ul { list-style: none; }
+    button { font-family: inherit; cursor: pointer; }
+
+    :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 4px; }
+
+    .wrap {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ---------- 吸顶公告条 ---------- */
+    .notice-bar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      height: var(--notice-h);
+      background: linear-gradient(90deg, var(--brand-dark), var(--brand) 55%, #cf7f8f);
+      color: #fff8f9;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      display: flex;
+      align-items: center;
+    }
+    .notice-bar .wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      overflow: hidden;
+    }
+    .notice-tag {
+      flex: none;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 1px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+    }
+    .notice-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .notice-text b { font-weight: 600; }
+    .notice-link {
+      margin-left: auto;
+      flex: none;
+      font-size: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+      padding-bottom: 1px;
+    }
+
+    /* ---------- 吸顶页头 ---------- */
+    .site-header {
+      position: sticky;
+      top: var(--notice-h);
+      z-index: 50;
+      background: rgba(253, 250, 249, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      width: 100%;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: none;
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      flex: none;
+    }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--brand-dark);
+      white-space: nowrap;
+    }
+    .main-nav {
+      display: flex;
+      gap: 4px;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .main-nav::-webkit-scrollbar { display: none; }
+    .main-nav a {
+      padding: 7px 12px;
+      font-size: 14px;
+      color: var(--ink-soft);
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background 0.2s, color 0.2s;
+    }
+    .main-nav a:hover { background: var(--brand-light); color: var(--brand-dark); }
+    .header-search {
+      margin-left: auto;
+      flex: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .search-box input {
+      width: 190px;
+      height: 36px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      padding: 0 36px 0 14px;
+      font-size: 13px;
+      color: var(--ink);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .search-box input::placeholder { color: var(--ink-mute); }
+    .search-box input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(231, 163, 176, 0.25);
+    }
+    .search-btn {
+      position: absolute;
+      right: 4px;
+      width: 28px;
+      height: 28px;
+      border: none;
+      border-radius: 50%;
+      background: transparent;
+      display: grid;
+      place-items: center;
+      color: var(--brand);
+    }
+    .search-btn:hover { background: var(--brand-light); }
+    .search-result-tip {
+      position: absolute;
+      top: 42px;
+      right: 0;
+      width: 260px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      padding: 10px 14px;
+      font-size: 13px;
+      color: var(--ink-soft);
+      display: none;
+      z-index: 70;
+    }
+    .search-result-tip.show { display: block; }
+    .search-result-tip b { color: var(--brand-dark); }
+    .search-result-tip .no-result { color: var(--ink-mute); }
+
+    /* ---------- 首屏 ---------- */
+    .hero {
+      background: linear-gradient(160deg, #fbeff2 0%, #fdfaf9 55%, #f6f0ea 100%);
+      border-bottom: 1px solid var(--line-soft);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 48px;
+      padding: 56px 0 60px;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      color: var(--brand-dark);
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid var(--line);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+    .hero-eyebrow span.dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--brand); display: inline-block;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.16;
+      letter-spacing: 0.03em;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+    h1 .hl {
+      color: var(--brand-dark);
+      position: relative;
+      white-space: nowrap;
+    }
+    h1 .hl::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 6px;
+      height: 10px;
+      background: rgba(231, 163, 176, 0.42);
+      border-radius: 6px;
+      z-index: -1;
+    }
+    .hero-desc {
+      font-size: 16px;
+      color: var(--ink-soft);
+      max-width: 520px;
+      margin-bottom: 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: 999px;
+      padding: 12px 24px;
+      font-size: 14.5px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: transform 0.18s, box-shadow 0.18s, background 0.18s;
+    }
+    .btn-primary {
+      background: var(--brand);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(184, 92, 110, 0.28);
+    }
+    .btn-primary:hover { background: var(--brand-dark); transform: translateY(-1px); }
+    .btn-ghost {
+      background: #fff;
+      color: var(--brand-dark);
+      border-color: var(--line);
+    }
+    .btn-ghost:hover { border-color: var(--accent); background: var(--brand-light); }
+    .hero-stats {
+      display: flex;
+      gap: 34px;
+      flex-wrap: wrap;
+    }
+    .hero-stats .stat b {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 26px;
+      color: var(--brand-dark);
+      line-height: 1.2;
+    }
+    .hero-stats .stat span { font-size: 12.5px; color: var(--ink-mute); letter-spacing: 0.04em; }
+
+    .hero-visual {
+      position: relative;
+      min-height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-visual .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(2px);
+      opacity: 0.55;
+    }
+    .blob-1 { width: 260px; height: 260px; background: #f4cdd5; top: 0; right: 12%; }
+    .blob-2 { width: 180px; height: 180px; background: #e9d8c6; bottom: 4%; left: 2%; }
+    .hero-card {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      background: #fff;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 18px;
+      border: 1px solid #fff;
+      transform: rotate(-1.5deg);
+    }
+    .hero-card .cover {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-bottom: 16px;
+      aspect-ratio: 4 / 3;
+      background: #f6eef0;
+    }
+    .hero-card .cover img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-card .meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--ink-mute);
+      margin-bottom: 8px;
+    }
+    .hero-card .meta .tag {
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+    }
+    .hero-card h3 {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .hero-card p { font-size: 13px; color: var(--ink-soft); }
+    .hero-badge {
+      position: absolute;
+      right: -18px;
+      top: 30px;
+      background: #fff;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      padding: 10px 16px;
+      font-size: 12px;
+      color: var(--brand-dark);
+      border: 1px solid var(--line-soft);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transform: rotate(2deg);
+    }
+    .hero-badge svg { width: 18px; height: 18px; flex: none; }
+
+    /* ---------- 布局骨架：三栏 ---------- */
+    .layout {
+      display: grid;
+      grid-template-columns: 184px minmax(0, 1fr) 252px;
+      gap: 28px;
+      align-items: start;
+      padding: 40px 0 64px;
+    }
+
+    .side-left { position: sticky; top: calc(var(--sticky-offset) + 20px); }
+    .side-left .side-title {
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      color: var(--ink-mute);
+      margin-bottom: 12px;
+      padding-left: 4px;
+    }
+    .channel-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .channel-nav a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--ink-soft);
+      transition: background 0.18s, color 0.18s;
+    }
+    .channel-nav a .num {
+      font-size: 11px;
+      color: var(--ink-mute);
+      font-family: var(--font-serif);
+      min-width: 18px;
+    }
+    .channel-nav a:hover, .channel-nav a.active {
+      background: var(--brand-light);
+      color: var(--brand-dark);
+    }
+    .side-left .side-note {
+      margin-top: 22px;
+      padding: 14px;
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      line-height: 1.65;
+    }
+    .side-left .side-note b { color: var(--brand-dark); display: block; margin-bottom: 4px; }
+
+    main { min-width: 0; }
+
+    .side-right { position: sticky; top: calc(var(--sticky-offset) + 20px); }
+    .side-card {
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .side-card h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .side-card h4::before {
+      content: "";
+      width: 4px; height: 14px;
+      border-radius: 2px;
+      background: var(--brand);
+    }
+    .rank-list li {
+      display: flex;
+      gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--line-soft);
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      align-items: baseline;
+    }
+    .rank-list li:last-child { border-bottom: none; }
+    .rank-list .rank-num {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      color: var(--ink-mute);
+      min-width: 18px;
+    }
+    .rank-list li:nth-child(1) .rank-num { color: var(--brand); font-weight: 700; }
+    .rank-list li:nth-child(2) .rank-num { color: var(--brand); }
+    .rank-list li:nth-child(3) .rank-num { color: var(--accent); }
+    .rank-list .rank-title { flex: 1; color: var(--ink); }
+    .rank-list .rank-hot { font-size: 11px; color: var(--ink-mute); white-space: nowrap; }
+
+    .update-list li {
+      font-size: 13px;
+      color: var(--ink-soft);
+      padding: 7px 0;
+      border-bottom: 1px dashed var(--line-soft);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .update-list li:last-child { border-bottom: none; }
+    .update-list .time { color: var(--ink-mute); font-size: 11.5px; white-space: nowrap; }
+
+    .tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag-cloud a {
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      font-size: 12.5px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      transition: background 0.18s;
+    }
+    .tag-cloud a:hover { background: #f0d7dd; }
+
+    /* ---------- 板块通用 ---------- */
+    .section { margin-bottom: 52px; scroll-margin-top: calc(var(--sticky-offset) + 20px); }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: 25px;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .section-head h2::before {
+      content: "";
+      width: 22px; height: 3px;
+      border-radius: 2px;
+      background: var(--brand);
+      display: inline-block;
+    }
+    .section-head .sub {
+      font-size: 13px;
+      color: var(--ink-mute);
+    }
+    .section-lead {
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      background: #fff;
+      border-left: 3px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* 概览正文 */
+    .overview-text {
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      padding: 26px 30px;
+      font-size: 15px;
+      color: var(--ink-soft);
+      box-shadow: var(--shadow-sm);
+    }
+    .overview-text p + p { margin-top: 14px; }
+    .overview-text strong { color: var(--brand-dark); font-weight: 600; }
+
+    /* 精选卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .content-card {
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .content-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .content-card .thumb {
+      aspect-ratio: 4 / 3;
+      background: var(--line-soft);
+      overflow: hidden;
+    }
+    .content-card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .card-body { padding: 15px 16px 17px; display: flex; flex-direction: column; flex: 1; }
+    .card-body .type {
+      align-self: flex-start;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      color: var(--brand-dark);
+      background: var(--brand-light);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 9px;
+    }
+    .card-body h3 {
+      font-size: 16px;
+      color: var(--ink);
+      margin-bottom: 8px;
+      line-height: 1.45;
+    }
+    .card-body .desc {
+      font-size: 13px;
+      color: var(--ink-soft);
+      flex: 1;
+      margin-bottom: 12px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--ink-mute);
+      border-top: 1px dashed var(--line-soft);
+      padding-top: 10px;
+    }
+    .card-meta .score { color: var(--gold); font-weight: 700; }
+    .card-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+    .card-tags span {
+      font-size: 11px;
+      color: var(--ink-mute);
+      background: #faf5f6;
+      border-radius: 4px;
+      padding: 1px 7px;
+    }
+
+    /* 动态列表 */
+    .feed-list { display: flex; flex-direction: column; gap: 0; background: #fff; border: 1px solid var(--line-soft); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .feed-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--line-soft);
+      font-size: 14px;
+    }
+    .feed-item:last-child { border-bottom: none; }
+    .feed-item .feed-time {
+      flex: none;
+      width: 88px;
+      font-size: 12px;
+      color: var(--brand-dark);
+      background: var(--brand-light);
+      text-align: center;
+      border-radius: 6px;
+      padding: 2px 0;
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+    .feed-item .feed-title { font-weight: 600; color: var(--ink); }
+    .feed-item .feed-desc { font-size: 13px; color: var(--ink-soft); }
+
+    /* 分类入口 */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .cat-item {
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.18s, background 0.18s;
+      box-shadow: var(--shadow-sm);
+    }
+    .cat-item:hover { border-color: var(--accent); background: #fffafb; }
+    .cat-item .cat-name { font-size: 15px; font-weight: 700; color: var(--ink); }
+    .cat-item .cat-desc { font-size: 12px; color: var(--ink-mute); line-height: 1.6; }
+    .cat-item .cat-count { font-size: 11px; color: var(--brand); margin-top: 2px; letter-spacing: 0.04em; }
+
+    /* 深度解析 */
+    .deep-article {
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      padding: 32px 38px;
+      box-shadow: var(--shadow-sm);
+      font-size: 15px;
+      color: var(--ink-soft);
+    }
+    .deep-article h3 {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      color: var(--ink);
+      margin: 26px 0 12px;
+      padding-left: 12px;
+      border-left: 3px solid var(--accent);
+    }
+    .deep-article h3:first-child { margin-top: 0; }
+    .deep-article p { margin-bottom: 12px; }
+    .deep-article ul { margin: 10px 0 16px 4px; }
+    .deep-article ul li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 7px;
+      font-size: 14.5px;
+    }
+    .deep-article ul li::before {
+      content: "";
+      position: absolute;
+      left: 2px; top: 10px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .deep-article strong { color: var(--brand-dark); }
+
+    /* 体验指南 */
+    .guide-steps { display: flex; flex-direction: column; gap: 14px; }
+    .guide-step {
+      display: flex;
+      gap: 18px;
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      box-shadow: var(--shadow-sm);
+      align-items: flex-start;
+    }
+    .step-num {
+      flex: none;
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+    }
+    .step-body h3 { font-size: 15.5px; color: var(--ink); margin-bottom: 5px; }
+    .step-body p { font-size: 13.5px; color: var(--ink-soft); }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-item {
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 16px 22px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: "+";
+      font-size: 20px;
+      color: var(--brand);
+      font-weight: 400;
+      transition: transform 0.2s;
+      flex: none;
+    }
+    .faq-item[open] summary::after { content: "–"; }
+    .faq-item .faq-a {
+      padding: 0 22px 18px;
+      font-size: 13.8px;
+      color: var(--ink-soft);
+      line-height: 1.75;
+    }
+
+    /* 评论 */
+    .comment-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .comment-card {
+      background: #fff;
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      font-size: 13.5px;
+      color: var(--ink-soft);
+    }
+    .comment-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .avatar {
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      background: var(--brand-light);
+      color: var(--brand-dark);
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      flex: none;
+    }
+    .comment-head .nick { font-size: 13px; font-weight: 600; color: var(--ink); }
+    .comment-head .date { font-size: 11px; color: var(--ink-mute); margin-left: auto; }
+    .comment-body { line-height: 1.7; }
+    .comment-body em { color: var(--brand-dark); font-style: normal; }
+
+    /* 资讯 */
+    .news-list { display: flex; flex-direction: column; gap: 0; background: #fff; border: 1px solid var(--line-soft); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .news-item {
+      display: flex;
+      gap: 16px;
+      padding: 16px 22px;
+      border-bottom: 1px solid var(--line-soft);
+      align-items: flex-start;
+    }
+    .news-item:last-child { border-bottom: none; }
+    .news-item .news-date {
+      flex: none;
+      font-size: 12px;
+      color: var(--ink-mute);
+      width: 82px;
+      padding-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+    .news-item .news-title { font-size: 14.5px; font-weight: 600; color: var(--ink); margin-bottom: 3px; }
+    .news-item .news-sum { font-size: 13px; color: var(--ink-soft); }
+
+    /* 相关推荐 */
+    .related-index { display: flex; flex-wrap: wrap; gap: 10px; }
+    .related-index a {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 18px;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      transition: all 0.18s;
+      box-shadow: var(--shadow-sm);
+    }
+    .related-index a:hover { border-color: var(--accent); color: var(--brand-dark); background: var(--brand-light); }
+
+    /* 榜单 / 时间线 */
+    .rank-table { background: #fff; border: 1px solid var(--line-soft); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .rank-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 20px;
+      border-bottom: 1px solid var(--line-soft);
+      font-size: 14px;
+    }
+    .rank-row:last-child { border-bottom: none; }
+    .rank-row .num {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      color: var(--ink-mute);
+      width: 22px;
+      flex: none;
+    }
+    .rank-row:nth-child(1) .num { color: var(--brand); font-weight: 700; }
+    .rank-row:nth-child(2) .num { color: var(--brand); }
+    .rank-row:nth-child(3) .num { color: var(--accent); }
+    .rank-row .name { font-weight: 600; color: var(--ink); flex: 1; min-width: 0; }
+    .rank-row .cat { font-size: 11.5px; color: var(--brand-dark); background: var(--brand-light); padding: 1px 9px; border-radius: 999px; white-space: nowrap; }
+    .rank-row .hot { font-size: 12px; color: var(--ink-mute); white-space: nowrap; }
+
+    /* 页尾 */
+    .site-footer {
+      background: #2d2427;
+      color: #cfc4c7;
+      padding: 48px 0 26px;
+      font-size: 13px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 36px;
+      margin-bottom: 34px;
+    }
+    .footer-brand .brand-name { color: #f7e9ec; font-size: 20px; }
+    .footer-brand p { margin-top: 12px; line-height: 1.8; color: #a99a9e; max-width: 300px; }
+    .footer-col h5 { color: #f0e3e6; font-size: 13.5px; margin-bottom: 14px; letter-spacing: 0.06em; }
+    .footer-col ul li { margin-bottom: 9px; }
+    .footer-col ul li a { color: #a99a9e; transition: color 0.18s; }
+    .footer-col ul li a:hover { color: #f7e9ec; }
+    .footer-bottom {
+      border-top: 1px solid #40373a;
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      color: #8f8186;
+      font-size: 12px;
+    }
+
+    /* ---------- 响应式 ---------- */
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 170px minmax(0, 1fr); }
+      .side-right { display: none; }
+      .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .hero-inner { grid-template-columns: 1fr; gap: 30px; }
+      .hero-visual { min-height: 300px; }
+      .hero-card { max-width: 360px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 740px) {
+      .wrap { padding: 0 16px; }
+      .layout { grid-template-columns: 1fr; gap: 0; padding: 26px 0 48px; }
+      .side-left { position: static; margin-bottom: 28px; }
+      .channel-nav { flex-direction: row; overflow-x: auto; gap: 8px; padding-bottom: 6px; scrollbar-width: none; }
+      .channel-nav::-webkit-scrollbar { display: none; }
+      .channel-nav a { white-space: nowrap; background: #fff; border: 1px solid var(--line-soft); }
+      .side-left .side-note { display: none; }
+      .side-right { display: block; position: static; margin-top: 36px; }
+      .section { margin-bottom: 40px; }
+      .card-grid { grid-template-columns: 1fr; }
+      .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .comment-grid { grid-template-columns: 1fr; }
+      .deep-article { padding: 24px 20px; }
+      .overview-text { padding: 20px; }
+      .hero-inner { padding: 36px 0 44px; }
+      .header-search .search-box input { width: 130px; }
+      .main-nav { display: none; }
+      .footer-grid { grid-template-columns: 1fr; gap: 26px; }
+      .feed-item { flex-direction: column; gap: 4px; }
+      .feed-item .feed-time { width: auto; align-self: flex-start; padding: 2px 10px; }
+      .news-item { flex-direction: column; gap: 4px; }
+      .news-item .news-date { width: auto; }
+      .hero-stats { gap: 22px; }
+      .hero-badge { right: 0; top: 6px; }
+    }
+    @media (max-width: 420px) {
+      .hero-card { transform: none; }
+      .cat-grid { grid-template-columns: 1fr; }
+      .header-search .search-box input { width: 96px; }
+      .brand-name { font-size: 18px; }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 吸顶公告条 -->
+  <div class="notice-bar" role="region" aria-label="站点公告">
+    <div class="wrap">
+      <span class="notice-tag">本周新增</span>
+      <span class="notice-text"><b>「秋日亲子穿搭图鉴」</b>上线 18 组搭配 · 「睡前共读 100 本」更新第 42 期 · 「妈妈情绪急救包」新增 6 个练习</span>
+      <a class="notice-link" href="/#latest">查看全部更新</a>
+    </div>
+  </div>
+
+  <!-- 吸顶页头 -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/#top" aria-label="漂亮的妈妈 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="#f7e9ec" stroke="#e7a3b0" stroke-width="1.2"/>
+          <path d="M20 9c3.6 0 6.4 2.9 6.4 6.5 0 2.4-1.3 4.5-3.2 5.6 2.6 1 4.4 3.5 4.4 6.4H12.4c0-2.9 1.8-5.4 4.4-6.4a6.4 6.4 0 0 1-3.2-5.6C13.6 11.9 16.4 9 20 9Z" fill="#b85c6e" opacity="0.85"/>
+          <circle cx="20" cy="14.5" r="2.2" fill="#fff"/>
+          <path d="M14 30c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#b85c6e" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">漂亮的妈妈</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="/#overview">领域概览</a>
+        <a href="/#featured">精选推荐</a>
+        <a href="/#latest">最新动态</a>
+        <a href="/#categories">分类入口</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">体验指南</a>
+        <a href="/#faq">常见问答</a>
+        <a href="/#comments">社区评论</a>
+      </nav>
+      <div class="header-search">
+        <div class="search-box">
+          <input type="search" id="siteSearch" placeholder="搜索穿搭 / 共读 / 食谱…" aria-label="站内搜索">
+          <button class="search-btn" id="searchBtn" aria-label="搜索">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+            </svg>
+          </button>
+          <div class="search-result-tip" id="searchTip" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="top"></div>
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="hero-eyebrow"><span class="dot"></span>亲子生活美学 · 妈妈自我成长</span>
+        <h1 id="hero-title">漂亮的妈妈</h1>
+        <p class="hero-desc">从一件亲子穿搭、一本睡前绘本，到一顿 20 分钟晚餐和一次情绪复盘——这里记录妈妈们真实可用的生活方法，也收藏那些被反复验证过的温柔细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/#featured">浏览本周精选 <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="/#guide">查看体验指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,284</b><span>条生活提案</span></div>
+          <div class="stat"><b>86</b><span>位社区妈妈</span></div>
+          <div class="stat"><b>11.25</b><span>本周更新日</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <div class="hero-card">
+          <div class="cover">
+            <img src="https://picsum.photos/seed/piaoliang-mama-hero/400/300" width="400" height="300" alt="秋日母女同色系针织穿搭封面" loading="eager">
+          </div>
+          <div class="meta">
+            <span class="tag">本周主打</span>
+            <span>11 月 25 日更新</span>
+          </div>
+          <h3>秋日同色系亲子穿搭图鉴</h3>
+          <p>驼色针织 + 燕麦半裙，18 组低饱和搭配，通勤接娃两不误。</p>
+        </div>
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b85c6e" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 3v18M3 12h18" stroke-linecap="round"/>
+          </svg>
+          今日 6 条新内容
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏布局 -->
+  <div class="wrap layout">
+
+    <!-- 左栏：频道索引 -->
+    <aside class="side-left" aria-label="频道索引">
+      <p class="side-title">频道索引</p>
+      <nav class="channel-nav" aria-label="内容频道">
+        <a href="/#featured" class="active"><span class="num">01</span>亲子穿搭</a>
+        <a href="/#featured"><span class="num">02</span>亲子共读</a>
+        <a href="/#featured"><span class="num">03</span>妈妈食谱</a>
+        <a href="/#latest"><span class="num">04</span>情绪管理</a>
+        <a href="/#latest"><span class="num">05</span>生活仪式感</a>
+        <a href="/#categories"><span class="num">06</span>居家整理</a>
+        <a href="/#deep"><span class="num">07</span>成长阅读</a>
+        <a href="/#comments"><span class="num">08</span>妈妈社区</a>
+        <a href="/#news"><span class="num">09</span>亲子出行</a>
+        <a href="/#faq"><span class="num">10</span>新手问答</a>
+      </nav>
+      <div class="side-note">
+        <b>本周关键词</b>
+        「低饱和亲子装」「20 分钟晚餐」「情绪急救包」——三个被社区妈妈反复翻牌的生活切口。
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+
+      <!-- 1. 领域概览 -->
+      <section class="section" id="overview" aria-labelledby="overview-title">
+        <div class="section-head">
+          <h2 id="overview-title">领域概览：亲子生活美学包含哪些方向</h2>
+          <span class="sub">2026 年 11 月观察</span>
+        </div>
+        <div class="overview-text">
+          <p><strong>亲子生活美学</strong>不是单一的穿搭风格，也不是单纯的育儿知识，它更像一套围绕「妈妈和孩子共同生活的日常」展开的方法集合。今天被搜索最多的方向集中在五块：一是<strong>低饱和亲子穿搭</strong>，强调同色系、可机洗、不挑身材；二是<strong>亲子共读与睡前故事</strong>，按年龄分层选书，重互动轻说教；三是<strong>妈妈快手食谱</strong>，主打 20 分钟上桌、孩子能参与；四是<strong>情绪管理与自我关照</strong>，包括情绪急救包、独处清单、家庭分工沟通；五是<strong>生活仪式感</strong>，从节气餐桌到周末小旅行。</p>
+          <p>这五个方向并不孤立。一套好穿的亲子装能减少早晨出门的摩擦，一本选对的睡前绘本能把情绪管理变成故事，一顿孩子参与制作的晚餐则同时解决了挑食和陪伴。漂亮的妈妈之所以被反复讨论，恰恰因为「漂亮」在生活语境里指的不是外表单一标准，而是<strong>把日常过出秩序感和松弛感</strong>的能力。当前值得关注的具体内容包括：11 月上新的「秋日同色系穿搭图鉴」、按 3—6 岁分层的「睡前共读 100 本」清单、被 2,300 位妈妈收藏的「20 分钟晚餐 30 道」，以及本周上线的「妈妈情绪急救包」练习册。</p>
+          <p>如果你刚开始接触这个领域，建议从「一套穿搭 + 一本绘本 + 一道快手菜」的最小组合入手，先建立可执行的日常节奏，再逐步扩展到仪式感和出行。下面各板块会把这些方向拆成可搜索、可对照的具体条目。</p>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="section" id="featured" aria-labelledby="featured-title">
+        <div class="section-head">
+          <h2 id="featured-title">精选内容推荐</h2>
+          <span class="sub">本周被收藏最多的 9 个条目</span>
+        </div>
+        <p class="section-lead">每一张卡片对应一个可以直接照着做的具体条目：有搭配清单、书单、食谱，也有情绪练习和出行路线。看点写的是它具体解决什么问题。</p>
+        <div class="card-grid">
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/qiuri-qinzi-chuanda/400/300" width="400" height="300" alt="秋日母女同色系针织穿搭图鉴封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">亲子穿搭</span>
+              <h3>秋日同色系亲子穿搭图鉴</h3>
+              <div class="card-tags"><span>低饱和</span><span>可机洗</span><span>通勤接娃</span></div>
+              <p class="desc">18 组驼色、燕麦、雾霾蓝搭配，标注每套的洗涤方式和适合身高段，早上 5 分钟能出门。</p>
+              <div class="card-meta"><span class="score">★ 4.9</span><span>收藏 1,204</span><span>11-24</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/shuiqian-gongdu100/400/300" width="400" height="300" alt="睡前共读100本绘本清单封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">亲子共读</span>
+              <h3>睡前共读 100 本 · 3—6 岁分层</h3>
+              <div class="card-tags"><span>年龄分层</span><span>互动提问</span><span>睡前 15 分钟</span></div>
+              <p class="desc">按情绪、自然、社交三类分书单，每本附 2 个共读提问，避免「读完不知道聊什么」。</p>
+              <div class="card-meta"><span class="score">★ 4.8</span><span>收藏 986</span><span>11-23</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/20fenzhong-wancan/400/300" width="400" height="300" alt="20分钟晚餐30道快手菜封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">妈妈食谱</span>
+              <h3>20 分钟晚餐 30 道</h3>
+              <div class="card-tags"><span>快手菜</span><span>孩子可参与</span><span>少洗碗</span></div>
+              <p class="desc">每道菜标注洗切时间和孩子能帮忙的步骤，从番茄滑蛋到三文鱼焖饭，工作日轮着做不重样。</p>
+              <div class="card-meta"><span class="score">★ 4.7</span><span>收藏 2,310</span><span>11-22</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/qingxu-jijiubao/400/300" width="400" height="300" alt="妈妈情绪急救包练习册封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">情绪管理</span>
+              <h3>妈妈情绪急救包 · 6 个练习</h3>
+              <div class="card-tags"><span>5 分钟练习</span><span>冲突后修复</span><span>自我关照</span></div>
+              <p class="desc">针对吼完孩子后的自责、睡眠不足的烦躁、伴侣分工不均的委屈，给出可当场执行的短练习。</p>
+              <div class="card-meta"><span class="score">★ 4.9</span><span>收藏 1,540</span><span>11-25</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/jieqi-canzhuo/400/300" width="400" height="300" alt="二十四节气家庭餐桌布置封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">生活仪式感</span>
+              <h3>二十四节气家庭餐桌</h3>
+              <div class="card-tags"><span>低成本</span><span>亲子手作</span><span>节气食单</span></div>
+              <p class="desc">每个节气一道应季菜加一个 10 分钟亲子手作，用一张桌布和当季食材把日子过出标记。</p>
+              <div class="card-meta"><span class="score">★ 4.6</span><span>收藏 720</span><span>11-20</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/zhoumo-qinzi-chuxing/400/300" width="400" height="300" alt="周末2小时亲子小出行路线封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">亲子出行</span>
+              <h3>周末 2 小时亲子小出行</h3>
+              <div class="card-tags"><span>地铁可达</span><span>半日往返</span><span>低体力</span></div>
+              <p class="desc">12 条城市近郊路线，标注推车友好程度和沿途厕所位置，专为「不想折腾一整天」的家庭设计。</p>
+              <div class="card-meta"><span class="score">★ 4.7</span><span>收藏 655</span><span>11-18</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/jujia-zhengli/400/300" width="400" height="300" alt="有娃家庭玄关整理七步法封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">居家整理</span>
+              <h3>有娃家庭玄关整理七步法</h3>
+              <div class="card-tags"><span>动线优化</span><span>孩子自理</span><span>低预算</span></div>
+              <p class="desc">从挂钩高度到鞋柜分层，按孩子身高重排玄关，让出门和回家少掉一半催促。</p>
+              <div class="card-meta"><span class="score">★ 4.5</span><span>收藏 512</span><span>11-16</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/chengzhang-yuedu/400/300" width="400" height="300" alt="妈妈成长阅读书单封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">成长阅读</span>
+              <h3>妈妈成长阅读 · 12 本非育儿书</h3>
+              <div class="card-tags"><span>碎片时间</span><span>非育儿</span><span>通勤可读</span></div>
+              <p class="desc">刻意避开育儿方法论，选时间管理、女性写作和自然观察类，给妈妈留一个不聊孩子的阅读口。</p>
+              <div class="card-meta"><span class="score">★ 4.6</span><span>收藏 438</span><span>11-14</span></div>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <div class="thumb"><img src="https://picsum.photos/seed/qinzi-shougong/400/300" width="400" height="300" alt="雨天亲子手作十个方案封面" loading="lazy"></div>
+            <div class="card-body">
+              <span class="type">亲子手作</span>
+              <h3>雨天亲子手作 10 个方案</h3>
+              <div class="card-tags"><span>家常材料</span><span>30 分钟内</span><span>3 岁+</span></div>
+              <p class="desc">只用纸、胶带、面粉和旧布头，每个方案标注收拾耗时，避免「做完更乱」的二次崩溃。</p>
+              <div class="card-meta"><span class="score">★ 4.4</span><span>收藏 389</span><span>11-12</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 / 动态 -->
+      <section class="section" id="latest" aria-labelledby="latest-title">
+        <div class="section-head">
+          <h2 id="latest-title">最新更新与社区动态</h2>
+          <span class="sub">截至 2026 年 11 月 25 日</span>
+        </div>
+        <ul class="feed-list">
+          <li class="feed-item"><span class="feed-time">今天 09:30</span><div><span class="feed-title">「妈妈情绪急救包」新增第 6 个练习</span><div class="feed-desc">主题为「冲突后 3 分钟修复对话」，附可打印的对话提示卡。</div></div></li>
+          <li class="feed-item"><span class="feed-time">今天 08:10</span><div><span class="feed-title">秋日同色系亲子穿搭图鉴更新 4 组</span><div class="feed-desc">新增雾霾蓝针织套装与燕麦色马甲组合，均标注可机洗。</div></div></li>
+          <li class="feed-item"><span class="feed-time">昨天 21:10</span><div><span class="feed-title">睡前共读 100 本上线第 42 期</span><div class="feed-desc">本期主题「分离焦虑」，选入《魔法亲亲》等 5 本，附共读提问。</div></div></li>
+          <li class="feed-item"><span class="feed-time">昨天 18:40</span><div><span class="feed-title">20 分钟晚餐新增「三文鱼焖饭」</span><div class="feed-desc">孩子可负责撕海苔和摆盘，全程一口锅，洗碗量降到最低。</div></div></li>
+          <li class="feed-item"><span class="feed-time">11 月 23 日</span><div><span class="feed-title">周末 2 小时亲子小出行新增 2 条路线</span><div class="feed-desc">城西湿地观鸟线和老城面包店徒步线，均标注推车友好。</div></div></li>
+          <li class="feed-item"><span class="feed-time">11 月 22 日</span><div><span class="feed-title">社区话题「你家的早晨出门流程」置顶</span><div class="feed-desc">已有 86 位妈妈分享流程卡，最高赞方案把出门时间压到 12 分钟。</div></div></li>
+          <li class="feed-item"><span class="feed-time">11 月 21 日</span><div><span class="feed-title">二十四节气家庭餐桌上线「小雪」食单</span><div class="feed-desc">包含萝卜炖牛腩与亲子手作小雪人饭团，材料均为家常。</div></div></li>
+          <li class="feed-item"><span class="feed-time">11 月 20 日</span><div><span class="feed-title">有娃家庭玄关整理七步法更新视频版</span><div class="feed-desc">补充了租住房免打孔的挂钩方案，适合不能改硬装的家庭。</div></div></li>
+          <li class="feed-item"><span class="feed-time">11 月 18 日</span><div><span class="feed-title">妈妈成长阅读新增 3 本通勤可读书目</span><div class="feed-desc">均为短篇集，单篇 15 分钟内可读完，适合地铁通勤。</div></div></li>
+          <li class="feed-item"><span class="feed-time">11 月 16 日</span><div><span class="feed-title">雨天亲子手作新增「纸胶带城市地图」</span><div class="feed-desc">用胶带在地板上贴出上学路线，孩子可参与规划并练习表达。</div></div></li>
+        </ul>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="section" id="categories" aria-labelledby="categories-title">
+        <div class="section-head">
+          <h2 id="categories-title">分类入口</h2>
+          <span class="sub">按你此刻最想解决的问题进入</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="/#featured"><span class="cat-name">亲子穿搭</span><span class="cat-desc">同色系、低饱和、可机洗的日常搭配</span><span class="cat-count">86 组搭配</span></a>
+          <a class="cat-item" href="/#featured"><span class="cat-name">亲子共读</span><span class="cat-desc">按年龄分层的睡前绘本与共读提问</span><span class="cat-count">100 本书单</span></a>
+          <a class="cat-item" href="/#featured"><span class="cat-name">妈妈食谱</span><span class="cat-desc">20 分钟上桌、孩子能参与的快手菜</span><span class="cat-count">30 道晚餐</span></a>
+          <a class="cat-item" href="/#latest"><span class="cat-name">情绪管理</span><span class="cat-desc">冲突后修复、睡眠不足、自我关照练习</span><span class="cat-count">6 个练习</span></a>
+          <a class="cat-item" href="/#latest"><span class="cat-name">生活仪式感</span><span class="cat-desc">节气餐桌、亲子手作与日常标记</span><span class="cat-count">24 个节气</span></a>
+          <a class="cat-item" href="/#categories"><span class="cat-name">居家整理</span><span class="cat-desc">按孩子身高重排动线，降低催促频率</span><span class="cat-count">7 步方法</span></a>
+          <a class="cat-item" href="/#deep"><span class="cat-name">成长阅读</span><span class="cat-desc">非育儿书单，给妈妈留一个自己的阅读口</span><span class="cat-count">12 本书</span></a>
+          <a class="cat-item" href="/#news"><span class="cat-name">亲子出行</span><span class="cat-desc">地铁可达、半日往返、低体力的近郊路线</span><span class="cat-count">12 条路线</span></a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="section" id="deep" aria-labelledby="deep-title">
+        <div class="section-head">
+          <h2 id="deep-title">深度解析：亲子生活美学里的具体判断</h2>
+          <span class="sub">约 800 字 · 阅读 6 分钟</span>
+        </div>
+        <div class="deep-article">
+          <h3>一、亲子穿搭为什么强调「同色系」而不是「同款」</h3>
+          <p>很多妈妈第一次尝试亲子装，会直接买同款不同码，结果发现孩子穿着还行，自己穿上却像借了童装。同色系搭配解决的是这个具体问题：它保留视觉上的「一家人感」，同时允许大人和孩子各自保留版型自由。实际操作上，选一个低饱和主色（驼、燕麦、雾霾蓝、灰绿），大人用外套或针织承担主色，孩子用同色帽子或裤子呼应即可。</p>
+          <p>判断一套亲子搭配是否值得入手，可以看三个维度：</p>
+          <ul>
+            <li><strong>洗涤成本</strong>：是否可机洗、是否掉色。带娃家庭不建议选只能手洗的浅色羊毛。</li>
+            <li><strong>活动余量</strong>：孩子抬手、蹲下时肩线和裤裆是否卡住，比好看更重要。</li>
+            <li><strong>复用频率</strong>：单件能否和现有衣橱里的其他衣服组合出三套以上。</li>
+          </ul>
+
+          <h3>二、睡前共读的关键不是「读多少本」，而是「怎么聊」</h3>
+          <p>共读书单容易越列越长，但真正影响孩子的是读完之后那两三句对话。以 3—6 岁为例，选书时可以按情绪、自然、社交三类轮换，避免连续一周都是同一主题。每本书准备两个开放问题，比如「你觉得小熊为什么躲起来」比「小熊做得对不对」更能引出表达。</p>
+          <p>如果你发现孩子反复要求读同一本，不必急着换新书。重复在共读里是安全感的来源，可以试着在第三次读的时候换一个提问角度，把重复变成熟悉感里的新发现。</p>
+
+          <h3>三、20 分钟晚餐的真实门槛在「洗切」而不是「炒」</h3>
+          <p>快手菜谱常见的问题是只计算了下锅时间，没算备菜时间。真正能在工作日执行的晚餐，通常满足三个条件：食材在周末已预处理、全程一口锅、孩子有可以参与的步骤。三文鱼焖饭之所以被反复收藏，是因为它把「洗切」压缩到 8 分钟，剩下的时间可以让孩子撕海苔、摆盘，既解决挑食又完成陪伴。</p>
+          <p>比较两道快手菜是否值得加入轮换清单，可以看：备菜是否需要三种以上刀具和砧板、是否需要中途换锅、剩菜复热后口感是否明显下降。</p>
+
+          <h3>四、情绪管理的落点应该是「可执行的小动作」</h3>
+          <p>「保持耐心」不是方法，「冲突后 3 分钟修复对话」才是。情绪急救包里的练习之所以有效，是因为它们把抽象的情绪调节拆成了具体动作：深呼吸 4 次、说出自己的感受而不是评价孩子、约定一个晚上再聊的时间。这些动作短到可以在厨房、在车里、在门口完成，不需要额外腾出整块时间。</p>
+          <p>判断一个情绪练习是否适合自己，可以问：它能不能在 5 分钟内做完？做完之后我是否知道下一步做什么？如果两个答案都是否，那它更适合作为阅读材料，而不是工具。</p>
+
+          <h3>五、仪式感的核心是「可重复」，不是「更隆重」</h3>
+          <p>节气餐桌之所以值得做，不是因为它好看，而是因为它给了家庭一个每两周重复一次的节奏。一张当季桌布、一道应季菜、一个 10 分钟手作，成本很低，但孩子会记住「这一天和别的日子不一样」。相反，一次筹备三天的派对往往只留下疲惫。仪式感的判断标准很简单：明年这个时候，你愿不愿意再做一次。</p>
+        </div>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section class="section" id="guide" aria-labelledby="guide-title">
+        <div class="section-head">
+          <h2 id="guide-title">体验指南：从哪个条目开始看</h2>
+          <span class="sub">按投入时间排序的消费路径</span>
+        </div>
+        <div class="guide-steps">
+          <div class="guide-step">
+            <span class="step-num">1</span>
+            <div class="step-body">
+              <h3>先用 5 分钟看「一套穿搭」</h3>
+              <p>从秋日同色系图鉴里挑一套最接近你现有衣橱的搭配，先不买新衣服，只调整颜色呼应。这一步的目的是验证「同色系」在你身上是否成立。</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <span class="step-num">2</span>
+            <div class="step-body">
+              <h3>再用 15 分钟挑一本共读书</h3>
+              <p>按孩子最近的情绪主题选书，优先选你愿意连续读三遍的。共读的投入不在书多，而在你能否稳定地每晚出现。</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <span class="step-num">3</span>
+            <div class="step-body">
+              <h3>用一顿晚餐验证快手菜是否适合你家</h3>
+              <p>先试「番茄滑蛋」这类容错率高的菜，记录备菜实际耗时。如果超过 15 分钟，说明需要先做周末预处理。</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <span class="step-num">4</span>
+            <div class="step-body">
+              <h3>情绪练习留到真正需要的那天</h3>
+              <p>不必提前通读，等冲突发生后直接翻到对应练习。工具类内容的正确打开方式是「用」，不是「看完」。</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <span class="step-num">5</span>
+            <div class="step-body">
+              <h3>最后再考虑仪式感和出行</h3>
+              <p>当日常节奏稳定后，再用节气餐桌或周末小出行做标记。判断标准：这件事明年你愿不愿意再做一次。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="section-head">
+          <h2 id="faq-title">常见问答</h2>
+          <span class="sub">来自社区的真实搜索问句</span>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>亲子共读一般从孩子几岁开始比较合适？</summary>
+            <div class="faq-a">多数家庭从 1 岁左右开始「翻书期」共读，重点不是读完，而是让孩子把书和陪伴联系起来。3 岁后可以开始有情节的绘本，并加入简单提问。关键不在起始年龄，而在是否固定时间段。</div>
+          </details>
+          <details class="faq-item">
+            <summary>同色系亲子装和同款亲子装有什么区别？</summary>
+            <div class="faq-a">同款是版型一致、尺码不同，容易显得像缩小版；同色系是颜色呼应、版型各自独立，大人保留自己的穿着风格，孩子也有活动空间。日常通勤场景下，同色系更耐穿也更好买。</div>
+          </details>
+          <details class="faq-item">
+            <summary>20 分钟晚餐真的能做好吗，还是需要提前备菜？</summary>
+            <div class="faq-a">大多数「20 分钟」指的是下锅到上桌的时间。要让工作日真正可行，通常需要周末做一次 40 分钟的洗切分装。判断一道菜是否值得进轮换清单，看它是否需要中途换锅、是否需要三种以上砧板。</div>
+          </details>
+          <details class="faq-item">
+            <summary>孩子挑食，快手菜还能让他参与吗？</summary>
+            <div class="faq-a">可以，而且参与往往比劝说有效。选择撕海苔、摆盘、搅拌这类低风险的步骤，让孩子对成品有「我做的」归属感。三文鱼焖饭和蔬菜卷特别适合这个思路。</div>
+          </details>
+          <details class="faq-item">
+            <summary>妈妈情绪急救包的练习需要每天做吗？</summary>
+            <div class="faq-a">不需要。它是工具型内容，适合在冲突后、睡眠不足或情绪明显低落时按需使用。日常更重要的是把「5 分钟独处」固定成习惯，而不是把练习变成新的任务清单。</div>
+          </details>
+          <details class="faq-item">
+            <summary>周末 2 小时亲子小出行，对年龄有要求吗？</summary>
+            <div class="faq-a">路线都标注了推车友好程度和步行距离，2 岁以上基本都适合。选路线时优先看厕所位置和回程地铁距离，这两项比风景更影响一趟出行的实际体验。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="section" id="comments" aria-labelledby="comments-title">
+        <div class="section-head">
+          <h2 id="comments-title">社区评论</h2>
+          <span class="sub">12 位妈妈的近期留言</span>
+        </div>
+        <div class="comment-grid">
+          <div class="comment-card"><div class="comment-head"><span class="avatar">林</span><span class="nick">林小满</span><span class="date">11-25</span></div><div class="comment-body">照着<em>秋日同色系图鉴</em>把驼色毛衣配了燕麦半裙，接娃时被问了链接，关键是都能机洗。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">苏</span><span class="nick">苏打妈妈</span><span class="date">11-25</span></div><div class="comment-body">睡前共读第 42 期的分离焦虑书单选得很准，我家娃这周正好上幼儿园，读到《魔法亲亲》安静下来了。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">陈</span><span class="nick">陈小满</span><span class="date">11-24</span></div><div class="comment-body">20 分钟晚餐的三文鱼焖饭已经做了三次，孩子负责撕海苔，挑食问题缓解不少。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">周</span><span class="nick">周屿</span><span class="date">11-24</span></div><div class="comment-body">情绪急救包的「冲突后 3 分钟」对我来说有点难，吼完还在气头上，不过提示卡贴在冰箱上确实有用。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">何</span><span class="nick">何夕</span><span class="date">11-23</span></div><div class="comment-body">玄关七步法改完，孩子自己能挂书包了，早上少催五遍。租住房用免打孔挂钩也够用。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">吴</span><span class="nick">吴桐</span><span class="date">11-23</span></div><div class="comment-body">希望共读书单能加上 6—8 岁的，我家已经过了绘本期，现在找章节书比较费劲。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">郑</span><span class="nick">郑一诺</span><span class="date">11-22</span></div><div class="comment-body">节气餐桌的小雪食单做了萝卜炖牛腩，饭团捏得不太像雪人，但孩子吃得很开心。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">许</span><span class="nick">许知夏</span><span class="date">11-22</span></div><div class="comment-body">周末出行路线标注厕所位置这点太实用了，带三岁娃出门最怕找不到洗手间。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">沈</span><span class="nick">沈迟</span><span class="date">11-21</span></div><div class="comment-body">妈妈成长阅读的 12 本非育儿书选得不错，终于有不聊孩子的书单了，通勤读短篇刚好。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">顾</span><span class="nick">顾青禾</span><span class="date">11-21</span></div><div class="comment-body">雨天手作的纸胶带城市地图，孩子玩了四十分钟，收拾也快，就是胶带有点费。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">唐</span><span class="nick">唐糖</span><span class="date">11-20</span></div><div class="comment-body">同色系搭配对胖妈妈真的友好，不像同款那么挑身材，希望多出深色系。</div></div>
+          <div class="comment-card"><div class="comment-head"><span class="avatar">韩</span><span class="nick">韩梅</span><span class="date">11-19</span></div><div class="comment-body">整体内容挺实用的，不过有些食谱的食材不太好买，建议标注替代方案。</div></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="section" id="news" aria-labelledby="news-title">
+        <div class="section-head">
+          <h2 id="news-title">相关资讯</h2>
+          <span class="sub">近 30 天亲子生活领域动态</span>
+        </div>
+        <ul class="news-list">
+          <li class="news-item"><span class="news-date">2026-11-25</span><div><div class="news-title">「妈妈情绪急救包」新增冲突后修复练习</div><div class="news-sum">第 6 个练习上线，配套可打印对话提示卡，上线当天收藏破 1,500。</div></div></li>
+          <li class="news-item"><span class="news-date">2026-11-23</span><div><div class="news-title">秋日亲子穿搭搜索量环比上升 38%</div><div class="news-sum">低饱和同色系成为本周被搜索最多的搭配词，驼色与雾霾蓝居前两位。</div></div></li>
+          <li class="news-item"><span class="news-date">2026-11-21</span><div><div class="news-title">睡前共读 100 本上线「分离焦虑」专题</div><div class="news-sum">针对入园季选入 5 本绘本，附共读提问，单日阅读量进入站内前三。</div></div></li>
+          <li class="news-item"><span class="news-date">2026-11-18</span><div><div class="news-title">社区发起「早晨出门流程卡」分享活动</div><div class="news-sum">已有 86 位妈妈提交流程卡，最高赞方案把出门准备压缩到 12 分钟。</div></div></li>
+          <li class="news-item"><span class="news-date">2026-11-15</span><div><div class="news-title">20 分钟晚餐系列新增「一口锅」标签</div><div class="news-sum">方便按洗碗量筛选菜谱，三文鱼焖饭与番茄滑蛋进入收藏榜前三。</div></div></li>
+          <li class="news-item"><span class="news-date">2026-11-03</span><div><div class="news-title">周末亲子小出行新增两条地铁直达路线</div><div class="news-sum">城西湿地观鸟线与老城面包店徒步线，均标注推车友好程度。</div></div></li>
+        </ul>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="section" id="related" aria-labelledby="related-title">
+        <div class="section-head">
+          <h2 id="related-title">相关推荐</h2>
+          <span class="sub">延伸方向与具体条目</span>
+        </div>
+        <div class="related-index">
+          <a href="/#featured">低饱和亲子装搭配公式</a>
+          <a href="/#featured">3—6 岁情绪绘本清单</a>
+          <a href="/#featured">一口锅晚餐菜谱</a>
+          <a href="/#deep">冲突后修复对话模板</a>
+          <a href="/#latest">小雪节气餐桌布置</a>
+          <a href="/#latest">玄关免打孔收纳方案</a>
+          <a href="/#news">地铁直达亲子路线</a>
+          <a href="/#comments">妈妈通勤阅读书单</a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：热门榜单 -->
+      <section class="section" id="ranking" aria-labelledby="ranking-title">
+        <div class="section-head">
+          <h2 id="ranking-title">本周热门榜单</h2>
+          <span class="sub">按 11 月 25 日收藏量排序</span>
+        </div>
+        <div class="rank-table">
+          <div class="rank-row"><span class="num">1</span><span class="name">20 分钟晚餐 · 三文鱼焖饭</span><span class="cat">食谱</span><span class="hot">收藏 2,310</span></div>
+          <div class="rank-row"><span class="num">2</span><span class="name">妈妈情绪急救包 · 6 个练习</span><span class="cat">情绪</span><span class="hot">收藏 1,540</span></div>
+          <div class="rank-row"><span class="num">3</span><span class="name">秋日同色系亲子穿搭图鉴</span><span class="cat">穿搭</span><span class="hot">收藏 1,204</span></div>
+          <div class="rank-row"><span class="num">4</span><span class="name">睡前共读 100 本 · 3—6 岁分层</span><span class="cat">共读</span><span class="hot">收藏 986</span></div>
+          <div class="rank-row"><span class="num">5</span><span class="name">周末 2 小时亲子小出行</span><span class="cat">出行</span><span class="hot">收藏 655</span></div>
+          <div class="rank-row"><span class="num">6</span><span class="name">有娃家庭玄关整理七步法</span><span class="cat">整理</span><span class="hot">收藏 512</span></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右栏：辅助信息 -->
+    <aside class="side-right" aria-label="辅助信息">
+      <div class="side-card">
+        <h4>今日更新流</h4>
+        <ul class="update-list">
+          <li><span>情绪急救包第 6 练</span><span class="time">09:30</span></li>
+          <li><span>秋日穿搭新增 4 组</span><span class="time">08:10</span></li>
+          <li><span>共读第 42 期上线</span><span class="time">昨天</span></li>
+          <li><span>三文鱼焖饭入库</span><span class="time">昨天</span></li>
+          <li><span>小雪食单发布</span><span class="time">11-21</span></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <h4>社区热榜</h4>
+        <ul class="rank-list">
+          <li><span class="rank-num">1</span><span class="rank-title">孩子挑食怎么破</span><span class="rank-hot">86 讨论</span></li>
+          <li><span class="rank-num">2</span><span class="rank-title">早晨出门流程卡</span><span class="rank-hot">72 讨论</span></li>
+          <li><span class="rank-num">3</span><span class="rank-title">同色系穿搭踩雷</span><span class="rank-hot">54 讨论</span></li>
+          <li><span class="rank-num">4</span><span class="rank-title">睡前共读选书难</span><span class="rank-hot">41 讨论</span></li>
+          <li><span class="rank-num">5</span><span class="rank-title">周末半日去哪儿</span><span class="rank-hot">37 讨论</span></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <h4>热门标签</h4>
+        <div class="tag-cloud">
+          <a href="/#featured">同色系</a>
+          <a href="/#featured">可机洗</a>
+          <a href="/#featured">睡前共读</a>
+          <a href="/#featured">20 分钟晚餐</a>
+          <a href="/#latest">情绪急救</a>
+          <a href="/#latest">节气餐桌</a>
+          <a href="/#news">地铁直达</a>
+          <a href="/#deep">通勤阅读</a>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- 页尾 -->
+  <footer class="site-footer" id="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-name">漂亮的妈妈</span>
+          <p>一个围绕亲子生活美学与妈妈自我成长的内容社区。记录可执行的穿搭、共读、食谱与情绪方法，也收藏那些被反复验证过的温柔细节。</p>
+        </div>
+        <div class="footer-col">
+          <h5>内容方向</h5>
+          <ul>
+            <li><a href="/#featured">亲子穿搭</a></li>
+            <li><a href="/#featured">亲子共读</a></li>
+            <li><a href="/#featured">妈妈食谱</a></li>
+            <li><a href="/#latest">情绪管理</a></li>
+            <li><a href="/#latest">生活仪式感</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>社区入口</h5>
+          <ul>
+            <li><a href="/#comments">妈妈评论</a></li>
+            <li><a href="/#ranking">本周榜单</a></li>
+            <li><a href="/#news">相关资讯</a></li>
+            <li><a href="/#faq">常见问答</a></li>
+            <li><a href="/#guide">体验指南</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>关于内容</h5>
+          <ul>
+            <li><a href="/#overview">领域概览</a></li>
+            <li><a href="/#deep">深度解析</a></li>
+            <li><a href="/#related">相关推荐</a></li>
+            <li><a href="/#top">回到顶部</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 漂亮的妈妈 · 内容均为社区分享与示例条目，具体效果因人而异。</span>
+        <span>数据统计截至 2026-11-25 · 收藏与讨论数据为站内示例</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('siteSearch');
+      var searchBtn = document.getElementById('searchBtn');
+      var searchTip = document.getElementById('searchTip');
+      var searchableNodes = document.querySelectorAll('main h2, main h3, main .content-card, main .cat-item, main .feed-item, main .news-item, main .rank-row, main .faq-item summary');
+
+      function runSearch() {
+        var q = (searchInput.value || '').trim().toLowerCase();
+        if (!q) {
+          searchTip.classList.remove('show');
+          searchTip.innerHTML = '';
+          return;
+        }
+        var hits = [];
+        searchableNodes.forEach(function (node) {
+          var text = (node.textContent || '').toLowerCase();
+          if (text.indexOf(q) !== -1) {
+            var label = (node.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 34);
+            if (label) hits.push(label);
+          }
+        });
+        searchTip.classList.add('show');
+        if (hits.length) {
+          var uniq = hits.filter(function (v, i, a) { return a.indexOf(v) === i; }).slice(0, 4);
+          searchTip.innerHTML = '找到 <b>' + hits.length + '</b> 处相关内容：<br>' + uniq.map(function (h) { return '· ' + h; }).join('<br>');
+        } else {
+          searchTip.innerHTML = '<span class="no-result">没有找到与「' + searchInput.value.trim() + '」直接相关的内容，试试「穿搭」「共读」「晚餐」「情绪」等词。</span>';
+        }
+      }
+
+      searchBtn.addEventListener('click', runSearch);
+      searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); runSearch(); }
+      });
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.search-box')) {
+          searchTip.classList.remove('show');
+        }
+      });
+    })();
+  </script>
+</body>
+  </html>
